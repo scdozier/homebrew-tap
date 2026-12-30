@@ -4,11 +4,11 @@ cask "crimsonpath" do
 
   url "https://github.com/scdozier/crimsonpath/releases/download/v#{version}/CrimsonPath-#{version}-macos-arm64-unsigned.dmg"
   name "CrimsonPath"
-  desc "Native macOS file manager written in Blood with Downloads overview, tabs, and built-in editor"
+  desc "Native file manager written in Blood"
   homepage "https://github.com/scdozier/crimsonpath"
 
-  depends_on macos: :sequoia
   depends_on arch: :arm64
+  depends_on macos: :sequoia
 
   app "CrimsonPath.app"
   binary "#{appdir}/CrimsonPath.app/Contents/MacOS/CrimsonPath", target: "crimsonpath"
