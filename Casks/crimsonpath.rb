@@ -1,6 +1,6 @@
 cask "crimsonpath" do
-  version "0.1.0"
-  sha256 "9ab1225e84d68c2da8631a035748b3f10de22c8fa42f658a06b3f4ddf72178e6"
+  version "0.1.2"
+  sha256 "db189ff4e4fcdf61772ce143c380ba4a9872c11cb669624686c9fb9e45a2c98c"
 
   url "https://github.com/scdozier/crimsonpath/releases/download/v#{version}/CrimsonPath-#{version}-macos-arm64-unsigned.dmg"
   name "CrimsonPath"
